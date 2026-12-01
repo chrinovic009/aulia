@@ -565,6 +565,19 @@ export const UPDATES: Update[] = [
   },
 ];
 
+/**
+ * Reprise : les listes d'objets (capacités, principes, tuiles…) n'avaient pas été mises à jour,
+ * à cause de l'ordre des clés (corrigé ci-dessus). On rejoue ces changements une fois.
+ */
+const isObjList = (v: unknown) => Array.isArray(v) && v.some((x) => x && typeof x === 'object');
+UPDATES.push({
+  id: '2026-12-01-reprise-listes',
+  label: 'Reprise des listes (capacités, principes) : Flow, Care, écosystème, À propos',
+  changes: UPDATES.filter((u) => ['2026-11-20-flow', '2026-12-01-flow-care-anima'].includes(u.id))
+    .flatMap((u) => u.changes)
+    .filter((c) => isObjList(c.from.fr) || isObjList(c.from.en)),
+});
+
 const getAt = (o: unknown, path: Path): unknown =>
   path.reduce<unknown>((cur, k) => (cur && typeof cur === 'object' ? (cur as Record<string | number, unknown>)[k] : undefined), o);
 
@@ -574,7 +587,12 @@ function setAt(o: unknown, path: Path, value: unknown) {
   cur[path[path.length - 1]] = value;
 }
 
-const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
+// comparaison indépendante de l'ordre des clés : PostgreSQL (jsonb) réordonne les champs des objets
+const canon = (v: unknown): unknown =>
+  Array.isArray(v) ? v.map(canon) : v && typeof v === 'object'
+    ? Object.fromEntries(Object.keys(v as object).sort().map((k) => [k, canon((v as Record<string, unknown>)[k])]))
+    : v;
+const same = (a: unknown, b: unknown) => JSON.stringify(canon(a)) === JSON.stringify(canon(b));
 
 /** Calcule la nouvelle version d'un bloc (ou null si rien ne change). Exporté pour les tests. */
 export function patchBlock(data: unknown, changes: Change[], codeData: unknown, locale: Lang): unknown | null {

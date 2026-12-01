@@ -41,3 +41,14 @@ test('ajout d’un membre : seulement si la place est libre', () => {
   const autre = { ...fr, members: [fr.members[0], { ...fr.members[0], name: 'Quelqu’un d’autre' }] };
   assert.equal(patchBlock(autre, c, fr, 'fr'), null);
 });
+
+test('les listes d’objets se comparent sans tenir compte de l’ordre des clés (jsonb)', () => {
+  const c = UPDATES.find((u) => u.id === '2026-12-01-reprise-listes')!.changes.filter((x) => x.block === 'entity:flow');
+  const fr = code('entity:flow', 'fr');
+  const old = c.find((x) => x.path[0] === 'capabilities')!.from.fr as any[];
+  // ordre des clés tel que PostgreSQL le renvoie
+  const live = { ...fr, capabilities: old.map((o) => ({ text: o.text, title: o.title, status: o.status })) };
+  const out = patchBlock(live, c, fr, 'fr') as any;
+  assert.equal(out.capabilities.length, fr.capabilities.length);
+  assert.ok(out.capabilities.every((x: any) => x.status === 'pilot'));
+});

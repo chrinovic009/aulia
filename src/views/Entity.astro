@@ -54,7 +54,9 @@ const arch = e.architecture.map((a, i) => ({ icon: archIcons[i] ?? 'spark', titl
       </div>
       <div class="emblem" aria-hidden="true">
         <span class="ring r1"></span><span class="ring r2"></span>
-        <span class="big-ico"><Icon name={entityIcon[e.slug] ?? 'layers'} size={72} /></span>
+        {e.logo
+          ? <span class="big-ico has-logo"><img src={e.logo} alt="" width="320" height="320" /></span>
+          : <span class="big-ico"><Icon name={entityIcon[e.slug] ?? 'layers'} size={72} /></span>}
       </div>
     </div>
   </section>
@@ -203,6 +205,21 @@ const arch = e.architecture.map((a, i) => ({ icon: archIcons[i] ?? 'spark', titl
     background: radial-gradient(circle at 50% 30%, rgba(150, 114, 29, 0.5), rgba(var(--card-rgb), 0.9) 70%);
     border: 1px solid rgba(255, 210, 48, 0.35);
     box-shadow: 0 0 80px rgba(150, 114, 29, 0.35);
+  }
+  .big-ico.has-logo {
+    background: radial-gradient(circle at 50% 35%, #ffffff, #eef2f8 70%);
+    border-color: rgba(255, 210, 48, 0.55);
+  }
+  .big-ico.has-logo img {
+    width: 74%;
+    height: auto;
+    animation: logo-in 1.2s var(--ease) both;
+  }
+  @keyframes logo-in {
+    from {
+      opacity: 0;
+      transform: scale(0.85) rotate(-8deg);
+    }
   }
   @keyframes spin {
     to {

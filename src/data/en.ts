@@ -201,6 +201,7 @@ const entities: Entity[] = [
     slug: 'flow',
     name: 'AULIA Flow',
     short: 'FLOW',
+    logo: '/images/flow/aulia-flow-mark.png',
     sector: 'Management & steering for any business',
     status: 'pilot',
     tagline: 'Connecting every business function to run operations better.',

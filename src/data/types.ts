@@ -25,6 +25,8 @@ export type Entity = {
   capabilities: { title: string; text: string; status: Status }[];
   architecture: { title: string; text: string }[];
   demo?: { label: string; href: string; note: string };
+  /** emblème de la filiale (image) affiché en grand sur sa page ; sinon une icône */
+  logo?: string;
   ecosystem: string;
   animaLink: string;
 };
