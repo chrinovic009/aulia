@@ -128,7 +128,7 @@ const entities: Entity[] = [
     capabilities: [
       {
         title: 'AULIA Care Core',
-        text: "Le socle opérationnel : patients, dossiers médicaux, consultations, hospitalisations, utilisateurs, services et administration. Priorités : fiabilité, sécurité, traçabilité, cohérence des données.",
+        text: "Le socle opérationnel : patients, dossiers médicaux, consultations, hospitalisations et administration, avec les unités Urgences, Ambulance, Chirurgie, Maternité et Dialyse, reliées par un moteur commun. Priorités : fiabilité, sécurité, traçabilité.",
         status: 'pilot',
       },
       {
@@ -152,6 +152,10 @@ const entities: Entity[] = [
         text: "Déploiement dans l'infrastructure de l'établissement lorsque c'est approprié, contrôle des accès selon les responsabilités, journalisation des opérations sensibles, sauvegarde et restauration.",
       },
       {
+        title: 'Un moteur commun aux unités',
+        text: "Le Care Workflow Engine relie les unités : demandes, tâches, événements et transferts suivent le patient d'un service à l'autre, avec des droits par métier et par unité.",
+      },
+      {
         title: 'Prouver avant de grandir',
         text: "Consolider le Core, gagner la confiance du terrain, puis développer l'intelligence clinique avec validation, et enfin étendre la connectivité.",
       },
@@ -164,7 +168,7 @@ const entities: Entity[] = [
     ecosystem:
       "AULIA Care est la filiale prioritaire de la première phase du groupe : elle doit démontrer la capacité d'AULIA à créer une solution utile, convaincre des établissements et bâtir sa crédibilité.",
     animaLink:
-      "À terme, ANIMA pourrait aider à structurer des observations dictées par un professionnel — y compris en swahili — et à faire ressortir les éléments à valider. Cette intégration relève de l'architecture cible.",
+      "L'orbe ANIMA est déjà présente dans les interfaces d'AULIA Care. Son agent clinique arrivera avec Diagnostic Agent : structurer des observations dictées — y compris en swahili — et faire ressortir les éléments à valider, sous le contrôle du professionnel.",
   },
   {
     slug: 'vigil',
@@ -207,38 +211,41 @@ const entities: Entity[] = [
     slug: 'flow',
     name: 'AULIA Flow',
     short: 'FLOW',
-    sector: 'Gestion, coordination & pilotage des opérations',
+    sector: 'Gestion & pilotage de toute entreprise',
     status: 'pilot',
     tagline: 'Connecter les fonctions de l\'entreprise pour mieux piloter ses opérations.',
     summary:
-      'Une solution qui connecte et structure la production, les finances, la logistique, les stocks, les ventes et le marketing pour piloter l\'entreprise sur des données fiables.',
+      'Un logiciel de gestion qui s\'adapte à toute entreprise — de la PME au grand groupe, de la mine au commerce — pour structurer ses opérations et la piloter sur des données fiables, même sans réseau.',
     presentation: [
-      "AULIA Flow est une solution technologique dédiée à la gestion, à la coordination et au pilotage des opérations des entreprises.",
-      "Elle connecte et structure les principales fonctions d'une organisation : production, finances, logistique, stocks, ventes et marketing. L'information circule entre les services et les dirigeants décident à partir de données fiables.",
-      "Elle s'adresse aux PME, aux grandes entreprises, aux industries ainsi qu'aux entreprises minières, commerciales et logistiques. AULIA Flow fonctionne déjà dans une usine de production.",
+      "AULIA Flow est une solution de gestion, de coordination et de pilotage des opérations, conçue pour s'adapter à toute entreprise, quelle que soit son activité : production, services, commerce, mines, logistique ou administration.",
+      "Elle relie les fonctions de l'organisation — finances, stocks, ventes, production, ressources — pour que l'information circule entre les services et que les dirigeants décident sur des données fiables.",
+      "Elle fonctionne aussi hors ligne : les équipes consultent et saisissent sans réseau, et tout se synchronise automatiquement au retour de la connexion. Elle s'installe comme une application depuis le navigateur, sans installateur.",
+      "Chaque entreprise est ouverte par AULIA, qui crée le compte de son dirigeant ; celui-ci crée ensuite les comptes de ses équipes. AULIA Flow fonctionne déjà dans une usine de production.",
     ],
     problems: [
       'Des informations dispersées entre outils, fichiers et services.',
       'Des ruptures de stock et des retards découverts trop tard.',
-      'Une visibilité limitée sur la production, les ventes et les performances.',
+      'Une visibilité limitée sur l\'activité, les ventes et les performances.',
       'Des décisions prises sans données fiables et à jour.',
+      'Des équipes bloquées dès que le réseau coupe.',
     ],
     mission:
-      'Aider les organisations à mieux fonctionner, à mieux coordonner leurs ressources et à mieux piloter leur développement.',
+      'Aider toute organisation à mieux fonctionner, à mieux coordonner ses ressources et à mieux piloter son développement.',
     capabilities: [
-      { title: 'Production', text: 'Suivi et coordination des opérations de production.', status: 'pilot' },
+      { title: 'Un socle pour toute entreprise', text: 'Une gestion qui s\'adapte à l\'activité : production, services, commerce, mines, logistique.', status: 'pilot' },
       { title: 'Stocks & logistique', text: 'Suivi des stocks, des approvisionnements et des livraisons.', status: 'pilot' },
-      { title: 'Finances', text: 'Suivi financier et indicateurs de performance.', status: 'pilot' },
-      { title: 'Ventes & marketing', text: 'Suivi des ventes et des actions commerciales.', status: 'pilot' },
+      { title: 'Finances & ventes', text: 'Suivi financier, ventes et indicateurs de performance.', status: 'pilot' },
+      { title: 'Hors ligne', text: 'Consultation et saisie sans réseau, synchronisation automatique au retour de la connexion.', status: 'pilot' },
+      { title: 'ANIMA dans Flow', text: 'Un assistant qui lit, guide, ajoute ou modifie à la demande, dans les limites du rôle de chacun et après confirmation.', status: 'pilot' },
     ],
     architecture: [
-      { title: 'Des fonctions connectées', text: 'Relier production, finances, logistique, stocks, ventes et marketing dans un même système.' },
-      { title: 'Une information qui circule', text: 'Partager entre les services une information structurée et à jour.' },
-      { title: 'Un pilotage fondé sur les données', text: 'Donner aux dirigeants des indicateurs fiables pour décider.' },
+      { title: 'Un socle universel', text: 'Une même base qui s\'adapte à chaque organisation, de la PME au grand groupe.' },
+      { title: 'Hors ligne d\'abord', text: 'Le travail continue sans réseau ; la synchronisation se fait d\'elle-même au retour de la connexion.' },
+      { title: 'Des comptes maîtrisés', text: 'AULIA ouvre l\'entreprise et le compte de son dirigeant ; le dirigeant crée ses équipes, avec des droits par rôle.' },
     ],
     ecosystem: 'AULIA Flow porte la dimension organisationnelle de l\'écosystème et fonctionne déjà dans une usine de production.',
     animaLink:
-      "ANIMA pourrait détecter un risque de rupture, en expliquer les facteurs et préparer une redistribution soumise à validation. Possibilité d'architecture cible.",
+      "ANIMA est déjà intégrée à AULIA Flow : à la demande de l'utilisateur, elle lit, guide, ajoute ou modifie des données, dans les limites de son rôle et toujours après confirmation. À terme, elle pourra croiser Flow avec les autres filiales, avec autorisation.",
   },
   {
     slug: 'vr',

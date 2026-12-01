@@ -110,6 +110,459 @@ export const UPDATES: Update[] = [
       },
     ],
   },
+  {
+    id: '2026-12-01-flow-care-anima',
+    label: 'Flow pour toute entreprise (hors ligne, ANIMA), unités du Core de Care, agents ANIMA',
+    // valeurs précédentes du code : un champ modifié entre-temps dans l'administration n'est pas remplacé
+    changes: [
+      {
+        "block": "entity:flow",
+        "path": [
+          "sector"
+        ],
+        "from": {
+          "en": "Operations management, coordination & control",
+          "fr": "Gestion, coordination & pilotage des opérations"
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "summary"
+        ],
+        "from": {
+          "en": "A solution that connects and structures production, finance, logistics, inventory, sales and marketing so companies can be run on reliable data.",
+          "fr": "Une solution qui connecte et structure la production, les finances, la logistique, les stocks, les ventes et le marketing pour piloter l'entreprise sur des données fiables."
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "presentation"
+        ],
+        "from": {
+          "en": [
+            "AULIA Flow is a technology solution dedicated to managing, coordinating and steering business operations.",
+            "It connects and structures the main functions of an organisation: production, finance, logistics, inventory, sales and marketing. Information flows between departments and leaders decide on reliable data.",
+            "It is designed for SMEs, large companies, industries, and mining, trading and logistics businesses. AULIA Flow is already running in a production plant."
+          ],
+          "fr": [
+            "AULIA Flow est une solution technologique dédiée à la gestion, à la coordination et au pilotage des opérations des entreprises.",
+            "Elle connecte et structure les principales fonctions d'une organisation : production, finances, logistique, stocks, ventes et marketing. L'information circule entre les services et les dirigeants décident à partir de données fiables.",
+            "Elle s'adresse aux PME, aux grandes entreprises, aux industries ainsi qu'aux entreprises minières, commerciales et logistiques. AULIA Flow fonctionne déjà dans une usine de production."
+          ]
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "problems"
+        ],
+        "from": {
+          "en": [
+            "Information scattered across tools, files and departments.",
+            "Stock-outs and delays discovered too late.",
+            "Limited visibility over production, sales and performance.",
+            "Decisions made without reliable, up-to-date data."
+          ],
+          "fr": [
+            "Des informations dispersées entre outils, fichiers et services.",
+            "Des ruptures de stock et des retards découverts trop tard.",
+            "Une visibilité limitée sur la production, les ventes et les performances.",
+            "Des décisions prises sans données fiables et à jour."
+          ]
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "mission"
+        ],
+        "from": {
+          "en": "To help organisations run better, coordinate their resources better and steer their growth better.",
+          "fr": "Aider les organisations à mieux fonctionner, à mieux coordonner leurs ressources et à mieux piloter leur développement."
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "capabilities"
+        ],
+        "from": {
+          "en": [
+            {
+              "title": "Production",
+              "text": "Tracking and coordinating production operations.",
+              "status": "pilot"
+            },
+            {
+              "title": "Inventory & logistics",
+              "text": "Tracking stock, supply and deliveries.",
+              "status": "pilot"
+            },
+            {
+              "title": "Finance",
+              "text": "Financial tracking and performance indicators.",
+              "status": "pilot"
+            },
+            {
+              "title": "Sales & marketing",
+              "text": "Tracking sales and commercial actions.",
+              "status": "pilot"
+            }
+          ],
+          "fr": [
+            {
+              "title": "Production",
+              "text": "Suivi et coordination des opérations de production.",
+              "status": "pilot"
+            },
+            {
+              "title": "Stocks & logistique",
+              "text": "Suivi des stocks, des approvisionnements et des livraisons.",
+              "status": "pilot"
+            },
+            {
+              "title": "Finances",
+              "text": "Suivi financier et indicateurs de performance.",
+              "status": "pilot"
+            },
+            {
+              "title": "Ventes & marketing",
+              "text": "Suivi des ventes et des actions commerciales.",
+              "status": "pilot"
+            }
+          ]
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "architecture"
+        ],
+        "from": {
+          "en": [
+            {
+              "title": "Connected functions",
+              "text": "Linking production, finance, logistics, inventory, sales and marketing in one system."
+            },
+            {
+              "title": "Information that flows",
+              "text": "Sharing structured, up-to-date information between departments."
+            },
+            {
+              "title": "Data-driven steering",
+              "text": "Giving leaders reliable indicators to decide."
+            }
+          ],
+          "fr": [
+            {
+              "title": "Des fonctions connectées",
+              "text": "Relier production, finances, logistique, stocks, ventes et marketing dans un même système."
+            },
+            {
+              "title": "Une information qui circule",
+              "text": "Partager entre les services une information structurée et à jour."
+            },
+            {
+              "title": "Un pilotage fondé sur les données",
+              "text": "Donner aux dirigeants des indicateurs fiables pour décider."
+            }
+          ]
+        }
+      },
+      {
+        "block": "entity:flow",
+        "path": [
+          "animaLink"
+        ],
+        "from": {
+          "en": "ANIMA could detect a stock-out risk, explain its causes and prepare a redistribution subject to validation. A target-architecture possibility.",
+          "fr": "ANIMA pourrait détecter un risque de rupture, en expliquer les facteurs et préparer une redistribution soumise à validation. Possibilité d'architecture cible."
+        }
+      },
+      {
+        "block": "entity:care",
+        "path": [
+          "capabilities"
+        ],
+        "from": {
+          "en": [
+            {
+              "title": "AULIA Care Core",
+              "text": "The operational foundation: patients, medical records, consultations, admissions, users, departments and administration. Priorities: reliability, security, traceability, data consistency.",
+              "status": "pilot"
+            },
+            {
+              "title": "Diagnostic Agent",
+              "text": "A clinical assistance layer: extracting and structuring information, summaries, risk-factor detection, and justified lines of investigation submitted to the professional.",
+              "status": "design"
+            },
+            {
+              "title": "Connected Care",
+              "text": "Secure interoperability: continuity of records between authorised facilities, controlled sharing, integration of compatible systems and equipment.",
+              "status": "design"
+            }
+          ],
+          "fr": [
+            {
+              "title": "AULIA Care Core",
+              "text": "Le socle opérationnel : patients, dossiers médicaux, consultations, hospitalisations, utilisateurs, services et administration. Priorités : fiabilité, sécurité, traçabilité, cohérence des données.",
+              "status": "pilot"
+            },
+            {
+              "title": "Diagnostic Agent",
+              "text": "Une couche d'assistance clinique : extraction et structuration d'informations, synthèses, repérage de facteurs de risque, pistes d'investigation justifiées et soumises au professionnel.",
+              "status": "design"
+            },
+            {
+              "title": "Connected Care",
+              "text": "Interopérabilité sécurisée : continuité des dossiers entre établissements autorisés, partage contrôlé, intégration de systèmes et équipements compatibles.",
+              "status": "design"
+            }
+          ]
+        }
+      },
+      {
+        "block": "entity:care",
+        "path": [
+          "architecture"
+        ],
+        "from": {
+          "en": [
+            {
+              "title": "The Core works on its own",
+              "text": "A facility can run an operational infrastructure without having to use artificial intelligence. Intelligence enriches the foundation; connectivity extends it."
+            },
+            {
+              "title": "Data sovereignty",
+              "text": "Deployment within the facility’s own infrastructure where appropriate, role-based access control, logging of sensitive operations, backup and recovery."
+            },
+            {
+              "title": "Prove before scaling",
+              "text": "Consolidate the Core, earn trust in the field, then develop clinical intelligence with proper validation, and finally extend connectivity."
+            }
+          ],
+          "fr": [
+            {
+              "title": "Le Core fonctionne seul",
+              "text": "Un établissement peut disposer d'une infrastructure opérationnelle sans être obligé d'utiliser l'intelligence artificielle. L'intelligence enrichit le socle ; la connectivité étend ses possibilités."
+            },
+            {
+              "title": "Souveraineté des données",
+              "text": "Déploiement dans l'infrastructure de l'établissement lorsque c'est approprié, contrôle des accès selon les responsabilités, journalisation des opérations sensibles, sauvegarde et restauration."
+            },
+            {
+              "title": "Prouver avant de grandir",
+              "text": "Consolider le Core, gagner la confiance du terrain, puis développer l'intelligence clinique avec validation, et enfin étendre la connectivité."
+            }
+          ]
+        }
+      },
+      {
+        "block": "entity:care",
+        "path": [
+          "animaLink"
+        ],
+        "from": {
+          "en": "In time, ANIMA could help structure observations dictated by a professional — including in Swahili — and highlight the points to be validated. This integration belongs to the target architecture.",
+          "fr": "À terme, ANIMA pourrait aider à structurer des observations dictées par un professionnel — y compris en swahili — et à faire ressortir les éléments à valider. Cette intégration relève de l'architecture cible."
+        }
+      },
+      {
+        "block": "page:home",
+        "path": [
+          "careText"
+        ],
+        "from": {
+          "en": "Our health company comes first. Its Core layer — patients, records, consultations, admissions, administration — is ready to run in a clinic and is in pilot phase. Diagnostic assistance and connected care come next.",
+          "fr": "Notre société de santé passe en premier. Sa couche Core — patients, dossiers, consultations, admissions, administration — est prête à fonctionner dans une clinique et en phase pilote. L’assistance au diagnostic et la continuité des soins suivront."
+        }
+      },
+      {
+        "block": "page:home",
+        "path": [
+          "careList"
+        ],
+        "from": {
+          "en": [
+            "Core — patients, records, consultations, admissions",
+            "Diagnostic Agent — clinical assistance (in development)",
+            "Connected Care — secure interoperability (next)"
+          ],
+          "fr": [
+            "Core — patients, dossiers, consultations, admissions",
+            "Diagnostic Agent — assistance clinique (en développement)",
+            "Connected Care — interopérabilité sécurisée (ensuite)"
+          ]
+        }
+      },
+      {
+        "block": "page:anima",
+        "path": [
+          "meta"
+        ],
+        "from": {
+          "en": "ANIMA, the transversal intelligence architecture of AULIA. Its first agent is already in service on this site; the full architecture is being built step by step.",
+          "fr": "ANIMA, l'architecture d'intelligence transversale d'AULIA. Son premier agent est déjà en service sur ce site ; l'architecture complète se construit étape par étape."
+        }
+      },
+      {
+        "block": "page:anima",
+        "path": [
+          "state"
+        ],
+        "from": {
+          "en": "First agent in service · full architecture in development",
+          "fr": "Premier agent en service · architecture complète en développement"
+        }
+      },
+      {
+        "block": "page:anima",
+        "path": [
+          "archNote"
+        ],
+        "from": {
+          "en": "Already in service through its first agent: conversation (text and voice), memory, appointment booking and governance. Multimodal perception, anticipation and coordination between subsidiaries are in development.",
+          "fr": "Déjà en service à travers son premier agent : conversation (écrit et voix), mémoire, prise de rendez-vous et gouvernance. La perception multimodale, l'anticipation et la coordination entre filiales sont en développement."
+        }
+      },
+      {
+        "block": "page:ecosystem",
+        "path": [
+          "lead"
+        ],
+        "from": {
+          "en": "AULIA at the centre. Specialised companies around it. ANIMA between them — its first agent is already in service.",
+          "fr": "AULIA au centre. Des entreprises spécialisées autour. ANIMA entre elles — son premier agent est déjà en service."
+        }
+      },
+      {
+        "block": "page:ecosystem",
+        "path": [
+          "roles"
+        ],
+        "from": {
+          "en": [
+            {
+              "icon": "building",
+              "title": "AULIA",
+              "text": "Parent company: vision, doctrine, governance, IP"
+            },
+            {
+              "icon": "layers",
+              "title": "Subsidiaries",
+              "text": "Autonomous companies, each mastering its field"
+            },
+            {
+              "icon": "network",
+              "title": "ANIMA",
+              "text": "Transversal intelligence layer — first agent in service"
+            }
+          ],
+          "fr": [
+            {
+              "icon": "building",
+              "title": "AULIA",
+              "text": "Société mère : vision, doctrine, gouvernance, PI"
+            },
+            {
+              "icon": "layers",
+              "title": "Filiales",
+              "text": "Des entreprises autonomes, chacune maître de son domaine"
+            },
+            {
+              "icon": "network",
+              "title": "ANIMA",
+              "text": "Couche d'intelligence transversale — premier agent en service"
+            }
+          ]
+        }
+      },
+      {
+        "block": "page:entity",
+        "path": [
+          "animaTag"
+        ],
+        "from": {
+          "en": "With ANIMA · target architecture",
+          "fr": "Avec ANIMA · architecture cible"
+        }
+      },
+      {
+        "block": "page:about",
+        "path": [
+          "now"
+        ],
+        "from": {
+          "en": [
+            {
+              "icon": "medical",
+              "title": "AULIA Care",
+              "text": "Core layer ready to run in a clinic, in pilot phase. Demo available."
+            },
+            {
+              "icon": "network",
+              "title": "ANIMA",
+              "text": "First agent in service on this site: it answers by text and voice and books presentations."
+            },
+            {
+              "icon": "link",
+              "title": "Partners",
+              "text": "ConnectMe, Mwinue Asimame, G20 — Journée Volley Ball."
+            },
+            {
+              "icon": "steps",
+              "title": "AULIA Flow",
+              "text": "Already running in a production plant. Vigil and VR follow."
+            }
+          ],
+          "fr": [
+            {
+              "icon": "medical",
+              "title": "AULIA Care",
+              "text": "Couche Core prête à fonctionner dans une clinique, en phase pilote. Démonstration disponible."
+            },
+            {
+              "icon": "network",
+              "title": "ANIMA",
+              "text": "Premier agent en service sur ce site : il répond à l’écrit et à la voix et fixe les présentations."
+            },
+            {
+              "icon": "link",
+              "title": "Partenaires",
+              "text": "ConnectMe, Mwinue Asimame, G20 — Journée Volley Ball."
+            },
+            {
+              "icon": "steps",
+              "title": "AULIA Flow",
+              "text": "Fonctionne déjà dans une usine de production. Vigil et VR suivent."
+            }
+          ]
+        }
+      },
+      {
+        "block": "ui",
+        "path": [
+          "animaLayer"
+        ],
+        "from": {
+          "en": "ANIMA — transversal layer, first agent in service",
+          "fr": "ANIMA — couche transversale, premier agent en service"
+        }
+      },
+      {
+        "block": "ui",
+        "path": [
+          "coreCaption"
+        ],
+        "from": {
+          "en": "First agent in service; the connections between subsidiaries are the target architecture.",
+          "fr": "Premier agent en service ; les connexions entre filiales relèvent de l’architecture cible."
+        }
+      }
+    ] as Change[],
+  },
 ];
 
 const getAt = (o: unknown, path: Path): unknown =>

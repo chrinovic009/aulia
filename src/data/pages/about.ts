@@ -38,9 +38,9 @@ const page = {
     nowTitle: 'Facts, <em>not promises.</em>',
     now: [
       { icon: 'medical', title: 'AULIA Care', text: 'Core layer ready to run in a clinic, in pilot phase. Demo available.' },
-      { icon: 'network', title: 'ANIMA', text: 'First agent in service on this site: it answers by text and voice and books presentations.' },
+      { icon: 'network', title: 'ANIMA', text: 'Agents in service: on this site (text, voice, appointments) and in AULIA Flow.' },
       { icon: 'link', title: 'Partners', text: 'ConnectMe, Mwinue Asimame, G20 — Journée Volley Ball.' },
-      { icon: 'steps', title: 'AULIA Flow', text: 'Already running in a production plant. Vigil and VR follow.' },
+      { icon: 'steps', title: 'AULIA Flow', text: 'For any business, offline included; already running in a production plant. Vigil and VR follow.' },
     ],
     demo: 'See the Care demo',
     partners: 'Our partners',
@@ -84,9 +84,9 @@ const page = {
     nowTitle: 'Des faits, <em>pas des promesses.</em>',
     now: [
       { icon: 'medical', title: 'AULIA Care', text: 'Couche Core prête à fonctionner dans une clinique, en phase pilote. Démonstration disponible.' },
-      { icon: 'network', title: 'ANIMA', text: 'Premier agent en service sur ce site : il répond à l’écrit et à la voix et fixe les présentations.' },
+      { icon: 'network', title: 'ANIMA', text: 'Agents en service : sur ce site (écrit, voix, rendez-vous) et dans AULIA Flow.' },
       { icon: 'link', title: 'Partenaires', text: 'ConnectMe, Mwinue Asimame, G20 — Journée Volley Ball.' },
-      { icon: 'steps', title: 'AULIA Flow', text: 'Fonctionne déjà dans une usine de production. Vigil et VR suivent.' },
+      { icon: 'steps', title: 'AULIA Flow', text: 'Pour toute entreprise, hors ligne compris ; fonctionne déjà dans une usine de production. Vigil et VR suivent.' },
     ],
     demo: 'Voir la démo de Care',
     partners: 'Nos partenaires',

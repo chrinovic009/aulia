@@ -120,7 +120,7 @@ const entities: Entity[] = [
     capabilities: [
       {
         title: 'AULIA Care Core',
-        text: 'The operational foundation: patients, medical records, consultations, admissions, users, departments and administration. Priorities: reliability, security, traceability, data consistency.',
+        text: 'The operational foundation: patients, medical records, consultations, admissions and administration, with the Emergency, Ambulance, Surgery, Maternity and Dialysis units linked by a common engine. Priorities: reliability, security, traceability.',
         status: 'pilot',
       },
       {
@@ -144,6 +144,10 @@ const entities: Entity[] = [
         text: 'Deployment within the facility’s own infrastructure where appropriate, role-based access control, logging of sensitive operations, backup and recovery.',
       },
       {
+        title: 'One engine across units',
+        text: 'The Care Workflow Engine links the units: requests, tasks, events and transfers follow the patient from one department to the next, with rights by profession and by unit.',
+      },
+      {
         title: 'Prove before scaling',
         text: 'Consolidate the Core, earn trust in the field, then develop clinical intelligence with proper validation, and finally extend connectivity.',
       },
@@ -156,7 +160,7 @@ const entities: Entity[] = [
     ecosystem:
       'AULIA Care is the priority subsidiary of the group’s first phase: it must demonstrate AULIA’s ability to build a useful solution, win over facilities and establish credibility.',
     animaLink:
-      'In time, ANIMA could help structure observations dictated by a professional — including in Swahili — and highlight the points to be validated. This integration belongs to the target architecture.',
+      'The ANIMA orb is already present in AULIA Care’s interfaces. Its clinical agent will arrive with Diagnostic Agent: structuring dictated observations — including in Swahili — and highlighting the points to validate, under the professional’s control.',
   },
   {
     slug: 'vigil',
@@ -197,37 +201,40 @@ const entities: Entity[] = [
     slug: 'flow',
     name: 'AULIA Flow',
     short: 'FLOW',
-    sector: 'Operations management, coordination & control',
+    sector: 'Management & steering for any business',
     status: 'pilot',
     tagline: 'Connecting every business function to run operations better.',
     summary:
-      'A solution that connects and structures production, finance, logistics, inventory, sales and marketing so companies can be run on reliable data.',
+      'Management software that adapts to any business — from SMEs to large groups, from mines to shops — to structure operations and steer on reliable data, even without a network.',
     presentation: [
-      'AULIA Flow is a technology solution dedicated to managing, coordinating and steering business operations.',
-      'It connects and structures the main functions of an organisation: production, finance, logistics, inventory, sales and marketing. Information flows between departments and leaders decide on reliable data.',
-      'It is designed for SMEs, large companies, industries, and mining, trading and logistics businesses. AULIA Flow is already running in a production plant.',
+      'AULIA Flow is a solution for managing, coordinating and steering operations, designed to adapt to any business, whatever its activity: production, services, trade, mining, logistics or administration.',
+      'It links the functions of the organisation — finance, inventory, sales, production, resources — so information flows between departments and leaders decide on reliable data.',
+      'It also works offline: teams look up and enter data without a network, and everything syncs automatically once the connection is back. It installs as an app from the browser, with no installer.',
+      'Each company is opened by AULIA, which creates its leader’s account; the leader then creates the accounts of their teams. AULIA Flow is already running in a production plant.',
     ],
     problems: [
       'Information scattered across tools, files and departments.',
       'Stock-outs and delays discovered too late.',
-      'Limited visibility over production, sales and performance.',
+      'Limited visibility over activity, sales and performance.',
       'Decisions made without reliable, up-to-date data.',
+      'Teams stuck as soon as the network drops.',
     ],
-    mission: 'To help organisations run better, coordinate their resources better and steer their growth better.',
+    mission: 'To help any organisation run better, coordinate its resources better and steer its growth better.',
     capabilities: [
-      { title: 'Production', text: 'Tracking and coordinating production operations.', status: 'pilot' },
+      { title: 'A foundation for any business', text: 'Management that adapts to the activity: production, services, trade, mining, logistics.', status: 'pilot' },
       { title: 'Inventory & logistics', text: 'Tracking stock, supply and deliveries.', status: 'pilot' },
-      { title: 'Finance', text: 'Financial tracking and performance indicators.', status: 'pilot' },
-      { title: 'Sales & marketing', text: 'Tracking sales and commercial actions.', status: 'pilot' },
+      { title: 'Finance & sales', text: 'Financial tracking, sales and performance indicators.', status: 'pilot' },
+      { title: 'Offline', text: 'Look-up and data entry without a network, automatic sync once the connection is back.', status: 'pilot' },
+      { title: 'ANIMA in Flow', text: 'An assistant that reads, guides, adds or edits on request, within each person’s role and after confirmation.', status: 'pilot' },
     ],
     architecture: [
-      { title: 'Connected functions', text: 'Linking production, finance, logistics, inventory, sales and marketing in one system.' },
-      { title: 'Information that flows', text: 'Sharing structured, up-to-date information between departments.' },
-      { title: 'Data-driven steering', text: 'Giving leaders reliable indicators to decide.' },
+      { title: 'A universal foundation', text: 'One base that adapts to each organisation, from SMEs to large groups.' },
+      { title: 'Offline first', text: 'Work goes on without a network; syncing happens by itself once the connection is back.' },
+      { title: 'Controlled accounts', text: 'AULIA opens the company and its leader’s account; the leader creates their teams, with role-based rights.' },
     ],
     ecosystem: 'AULIA Flow carries the organisational dimension of the ecosystem and is already running in a production plant.',
     animaLink:
-      'ANIMA could detect a stock-out risk, explain its causes and prepare a redistribution subject to validation. A target-architecture possibility.',
+      'ANIMA is already built into AULIA Flow: at the user’s request, it reads, guides, adds or edits data, within their role and always after confirmation. In time, it will be able to connect Flow with the other subsidiaries, with authorisation.',
   },
   {
     slug: 'vr',
