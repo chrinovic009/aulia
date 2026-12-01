@@ -100,6 +100,7 @@ const entities: Entity[] = [
     slug: 'care',
     name: 'AULIA Care',
     short: 'CARE',
+    logo: '/images/care/aulia-care-mark.png',
     sector: 'Health & medical information systems',
     status: 'pilot',
     tagline: 'Technology in service of medical intelligence.',
